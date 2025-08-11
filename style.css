@@ -1,0 +1,261 @@
+:root {
+    --yellow: #FFE81E;
+    --dark-green: #2C3B21;
+    --light-green: #DDFFD9;
+    --mint-green: #7AB392;
+    --dark-text: #2C3B21;
+    --light-text: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Aeonik', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+    background-color: var(--light-green);
+    color: var(--dark-text);
+    line-height: 1.5;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 1rem 0;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0.8rem 2rem;
+    background-color: var(--yellow);
+    border-radius: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.palm-icon {
+    font-size: 1.4rem;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    color: var(--dark-text);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.apply-btn {
+    background-color: var(--dark-green);
+    color: var(--light-text);
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 100px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.apply-btn.light {
+    background-color: var(--light-green);
+    color: var(--dark-green);
+}
+
+main {
+    padding-top: 120px;
+}
+
+.hero {
+    text-align: center;
+    padding: 4rem 1rem;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    line-height: 1.2;
+    margin-bottom: 2rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.why-harbour {
+    text-align: center;
+    padding: 4rem 1rem;
+}
+
+.why-harbour h2 {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 3rem auto;
+    padding: 0 1rem;
+}
+
+.feature-card {
+    padding: 2rem;
+    border-radius: 20px;
+    text-align: left;
+}
+
+.feature-card.green {
+    background-color: var(--mint-green);
+}
+
+.feature-card.yellow {
+    background-color: var(--yellow);
+}
+
+.feature-card.yellow-small {
+    background-color: var(--yellow);
+}
+
+.feature-card.green-large {
+    background-color: var(--mint-green);
+}
+
+.feature-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.goal {
+    text-align: center;
+    padding: 4rem 1rem;
+}
+
+.goal h2 {
+    font-size: 3rem;
+    margin-bottom: 3rem;
+}
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.category {
+    background-color: var(--yellow);
+    padding: 2rem;
+    border-radius: 20px;
+    text-align: left;
+}
+
+.category h3 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+
+.cta {
+    background-color: var(--dark-green);
+    color: var(--light-text);
+    padding: 4rem 1rem;
+    border-radius: 20px;
+    margin: 4rem auto;
+    max-width: 1200px;
+}
+
+.cta-content {
+    text-align: left;
+    max-width: 600px;
+}
+
+.cta h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.cta p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+footer {
+    background-color: var(--dark-green);
+    color: var(--light-text);
+    padding: 4rem 1rem;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.footer-text {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-links {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-links a {
+    color: var(--light-text);
+    text-decoration: none;
+}
+
+.copyright {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .features-grid,
+    .categories {
+        grid-template-columns: 1fr;
+    }
+
+    .why-harbour h2,
+    .goal h2,
+    .cta h2 {
+        font-size: 2rem;
+    }
+}
